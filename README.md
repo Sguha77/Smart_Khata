@@ -1,6 +1,6 @@
-# SmartGalla - Advanced Web-Based POS & Inventory Management System
+# Smart Khata - Advanced Web-Based POS & Inventory Management System
 
-SmartGalla is a fully responsive, cloud-compatible Point of Sale (POS) and Inventory Management web application. It is designed to empower small to medium retail businesses with real-time analytics, barcode scanning, and seamless checkout experiences.
+Smart Khata is a fully responsive, cloud-compatible Point of Sale (POS) and Inventory Management web application. It is designed to empower small to medium retail businesses with real-time analytics, barcode scanning, and seamless checkout experiences.
 
 ## 🚀 Features
 
